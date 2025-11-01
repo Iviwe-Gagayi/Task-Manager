@@ -15,10 +15,11 @@ const app = express();
 const cors = require("cors");
 
 // allow your frontend origin
-const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173"; 
+const frontendVercelURL = 'https://task-manager-frontend-seven-steel.vercel.app'; // Or whatever Vercel assigned you
+const yourCustomDomain = 'https://www.task-board.site';  
 
 app.use(cors({
-  origin: FRONTEND_URL,                
+  origin: ['http://localhost:5173', frontendVercelURL, yourCustomDomain],                
   methods: ["GET","POST","PATCH","PUT","DELETE","OPTIONS"],
   allowedHeaders: ["Content-Type","Authorization"],
   credentials: false                    
