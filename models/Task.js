@@ -10,7 +10,7 @@ description:{
 },
 status:{
     type: String,
-    enum: ["pending", "completed", "in progress"],
+    enum: ["pending", , "in-progress", "completed"],
     default: "pending",
 },
 
